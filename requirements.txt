@@ -1,0 +1,14 @@
+streamlit
+pandas
+folium
+streamlit-folium
+st-gsheets-connection
+python-telegram-bot
+gspread
+oauth2client
+fpdf2
+streamlit
+pandas
+opencv-python-headless
+numpy
+Pillow
